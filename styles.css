@@ -1,0 +1,115 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.item-container{
+    display: grid;
+    grid-template-columns: 16rem 16rem;
+}
+
+.item-container > div{
+    margin: 0;
+}
+
+
+.v-flex-container {
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+  }
+
+
+
+.time-taken{
+    color:red;
+    text-transform:  bold;
+}
+
+#timeList{
+    display: grid;
+    grid-template-columns: auto auto;
+    padding: 5px 5px 5px 5px;
+    border: 5px;
+    height:150px;
+    width:450px;
+    overflow: scroll;
+}
+
+#message{
+    min-width: 32rem;
+    min-height: 10rem;
+}
+
+.padding{
+    padding: 10px;
+}
+   
+
+.ui-datepicker-header{
+    color:  white;
+    border: 0;
+    background-color: black;
+}
+
+.ui-datepicker{
+    width:32rem;
+    color:  white;
+    background-color: black;
+    text-align: center;
+    text-decoration: dashed;
+}
+
+.ui-datepicker td {
+    text-align: center; /* Centers the text horizontally */
+    vertical-align: middle; /* Centers the text vertically */
+}
+
+.ui-datepicker td a,.ui-datepicker td span {
+    display: flex;
+    align-items: center;
+    margin:0;
+    justify-content: center;
+    min-height: inherit; /* Ensures it inherits the height from the td */
+    width: inherit;
+}
+
+/* Dates that are available and unselectable dates*/
+.ui-datepicker td.ui-datepicker-unselectable.ui-state-disabled.av, .ui-datepicker td.ui-datepicker-unselectable.ui-state-disabled.notav {
+    color: white !important; /* Make text white */
+    opacity: 0.85; /* Slight transparency to indicate unavailability */
+    pointer-events: none; /* Prevent click events */
+}
+
+.ui-datepicker td.ui-datepicker-today .ui-state-highlight {
+    background-color: white;
+    color: black;
+    font-weight: bold;
+}
+.ui-datepicker td.ui-datepicker-today  a.ui-state-active {
+    background-color: #007fff;
+    color: white;
+    font-weight: bold;
+    border: 0px;
+}
+.ui-datepicker-week-end{
+    text-align: center;
+    text-decoration: dashed;
+}
+
+.ui-icon-circle-triangle-e{
+    background-color: white;
+    filter: invert(1);
+}
+.ui-icon-circle-triangle-w{
+    background-color: white;
+    filter: invert(1);
+}
+
+.ui-widget-content{
+    text-align: center;
+    text-decoration: dashed;
+}
+.ui-state-default{
+    height: 40px;
+    padding:40px 40px 40px 40px;
+}

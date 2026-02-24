@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding:0;
+    color: black;
+  }
+  
+  
+  a:hover{
+    color: #00f800;
+  }
+  
+  
+  a:active{
+    color: rgba(67, 67, 185,0.9);
+  }
+
+  body{
+    font-family: "Roboto", serif;
+    background-color: white;
+    font-size: 1rem;
+    min-height: 100vh;
+    display:flex;
+    flex-direction: column;
+  }
+  
+  h1{
+    font-family: "Roboto", serif;
+    font-size: 2.5rem;
+    font-weight: 600;
+  }
+  
+  .title {
+    font-family: "Open Sans", serif;
+    font-size: 2.5rem;
+  }
+  
+  h2 {
+    font-size: 1.5rem;
+    font-weight: 500;
+  }
+  p{  
+    font-size: 1.2rem;
+  }
+
+  .padding{
+   padding: 10px;
+  }
+  
+  .v-flex-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+  
+  .h-flex-container {
+    display: flex;
+    flex-direction: row;
+    margin-left: 2px;
+  }
+  
+  
+  
+  i.fab.fa-github {
+     font-size: 24px;
+     text-decoration: none;
+  }
+  a:hover i.fab.fa-github {
+     color: gray; 
+  }
+  
+  i.fab.fa-linkedin {
+     font-size: 24px;
+     text-decoration: none;
+  }
+  a:hover i.fab.fa-linkedin {
+    color: gray; 
+  }
+  
+  .info-grid{
+    display: grid;
+    grid-template-columns: 0.15fr 0.2fr;
+    grid-template-rows: 0.4fr;
+    column-gap: 20px;
+  }
+
+  .info-grid div{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: 0.2rem;
+  }
+  
+  button{
+    background-color: yellow;
+    padding: 0.4rem;
+    color: black;
+    font-weight: bold;
+  }
+
+  button:hover{
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);;;
+  }
+
+
+  button:active {
+    background-color: #00f800;
+    transform: translateY(2px);
+  }
+
+  
+  #footer{
+    margin-top: auto;
+    z-index:9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    overflow: hidden;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    color: white;
+    background-color: black;
+    text-align: center;
+  }
+  
+  @media (max-width: 600px){
+    .h-flex-container{
+       flex-direction: column;
+     }  
+  }
